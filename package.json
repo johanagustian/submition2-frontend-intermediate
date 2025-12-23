@@ -1,0 +1,43 @@
+{
+  "name": "app-starter-project-with-webpack",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "webpack --config webpack.prod.js",
+    "start-dev": "webpack serve --config webpack.dev.js",
+    "serve": "http-server dist -p 8080 -c-1",
+    "build:dev": "webpack --config webpack.dev.js",
+    "test:pwa": "lighthouse http://localhost:9000 --view"
+  },
+  "keywords": [],
+  "author": "JOHAN_AGUSTIAN_POHAN <johanagustianpohan@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "core-js": "^3.46.0",
+    "idb": "^8.0.3",
+    "leaflet": "^1.9.4",
+    "regenerator-runtime": "^0.14.1",
+    "sweetalert2": "^11.26.3",
+    "tiny-slider": "^2.9.4",
+    "workbox-background-sync": "^7.3.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.9",
+    "@babel/preset-env": "^7.26.9",
+    "babel-loader": "^10.0.0",
+    "clean-webpack-plugin": "^4.0.0",
+    "copy-webpack-plugin": "^13.0.0",
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.3",
+    "http-server": "^14.1.1",
+    "lighthouse": "^11.0.0",
+    "mini-css-extract-plugin": "^2.9.2",
+    "style-loader": "^4.0.0",
+    "terser-webpack-plugin": "^5.3.14",
+    "webpack": "^5.98.0",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.0",
+    "webpack-merge": "^6.0.1",
+    "workbox-webpack-plugin": "^7.4.0"
+  }
+}

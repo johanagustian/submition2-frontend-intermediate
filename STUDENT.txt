@@ -1,0 +1,1 @@
+URL = dicoding-story-app-johan-pohan.netlify.app
